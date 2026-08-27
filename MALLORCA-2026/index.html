@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Mallorca — Un été. Une île. Des souvenirs.</title>
+    <meta
+      name="description"
+      content="Un film de voyage à Mallorca. Un été, une île, des souvenirs."
+    />
+
+    <!-- MODIFIER ICI : polices — Poppins (titres) + Work Sans (texte) + IBM Plex Mono (labels) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Grain de pellicule — recouvre tout le site, très léger, ne pas supprimer -->
+    <div class="film-grain" aria-hidden="true"></div>
+
+    <!-- ============================================ -->
+    <!-- NAVIGATION -->
+    <!-- ============================================ -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="#top" class="nav__logo">TRAVEL VLOG de Madi & Marine</a>
+
+        <nav class="nav__links" id="navLinks">
+          <a href="#film" class="nav__link">Film</a>
+          <a href="#petit-mot" class="nav__link">Ton petit Comm'</a>
+          <a href="#livre-d-or" class="nav__link">Livre d'or</a>
+          <a href="#merci" class="nav__link">Merci</a>
+        </nav>
+
+        <button
+          class="nav__burger"
+          id="navBurger"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============================================ -->
+      <!-- HERO -->
+      <!-- ============================================ -->
+      <section class="hero" id="hero">
+        <!-- MODIFIER ICI : image de fond du hero. Remplacer la couleur de secours par assets/hero.jpg -->
+        <div
+          class="hero__bg"
+          style="background-image: url(&quot;assets/images/hero.jpg&quot;)"
+        ></div>
+        <div class="hero__scrim"></div>
+
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal">MADI & MARINE</p>
+          <h1 class="hero__title reveal">
+            <span class="hero__title-line">TRAVEL VLOG</span
+            ><span class="hero__title-line hero__title-line--offset"></span>
+          </h1>
+          <p class="hero__tagline reveal">
+            Un billet d'avion, Ma Go, et le reste on verra !
+          </p>
+
+          <div class="hero__meta reveal">
+            <span class="hero__film-label">Prépares tes PopCorn </span>
+            <span class="hero__divider"> | </span>
+            <span class="hero__duration">Et ton humour</span>
+          </div>
+
+          <a href="#film" class="btn btn--primary reveal" id="watchBtn">
+            <span class="btn__icon">▶</span>
+            <span>Je regarde ça !</span>
+          </a>
+
+          <!-- MODIFIER ICI : la petite phrase d'accroche sous le bouton -->
+          <p class="hero__quote reveal">«Madré Miiia... ça c'est fait.»</p>
+        </div>
+
+        <div class="hero__scrollcue" aria-hidden="true">
+          <span></span>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- SCÈNE 01 — L'ÉTÉ OÙ... (l'histoire) -->
+      <!-- ============================================ -->
+      <section class="section story" id="histoire">
+        <div class="section__inner section__inner--narrow">
+          <p class="scene-label reveal">Scène 01</p>
+          <!-- MODIFIER ICI : titre de la section histoire -->
+          <h2 class="story__title reveal">Notre premier voyage</h2>
+          <!-- MODIFIER ICI : le texte de l'histoire. Le garder court et sincère. -->
+          <p class="story__text reveal">
+            Un Road Trip à Mallorca<br />
+            Deux Meilleures Amies<br />
+            Sans organisation, juste voir où l'aventure va nous mener <br />
+            Et nous voilà à jouer les apprenties vloggeuses!
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- SCÈNE 02 — LE FILM -->
+      <!-- ============================================ -->
+      <section class="section film" id="film">
+        <div class="section__inner">
+          <p class="scene-label reveal">Scène 02</p>
+          <!-- MODIFIER ICI : titre de la section film -->
+          <h2 class="section__title reveal">Le film</h2>
+          <!-- MODIFIER ICI : description du film -->
+          <p class="section__lead reveal">
+            1h17 de fous rires, de rencontres, d'émotions et de souvenirs.<br />
+            Bon... c'est pas parfait sorry ! <br />
+            On repassera pour la qualité cinématographique, <br />
+            so, Made With Love !
+          </p>
+
+          <div class="player reveal">
+            <!--
+          MODIFIER ICI : vidéo du film.
+          Un film de 1h17 est trop lourd pour être hébergé directement sur le plan
+          gratuit de Netlify. La vidéo est donc hébergée sur YouTube en mode
+          "non répertoriée" (unlisted) et intégrée ci-dessous.
+
+          Pour changer de vidéo : remplacez l'identifiant après "/embed/" par celui
+          de votre nouvelle vidéo (récupéré via "Partager" → "Intégrer" sur YouTube).
+        -->
+            <iframe
+              class="player__video"
+              src="https://www.youtube-nocookie.com/embed/jFSiExAYLQU"
+              title="Mallorca — le film"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+
+            <!--
+          ALTERNATIVE : si votre vidéo est assez légère (moins de ~100 Mo, par
+          exemple compressée avec HandBrake), vous pouvez la garder en local sur
+          le site plutôt que sur YouTube. Supprimez l'iframe ci-dessus et
+          décommentez le bloc <video> ci-dessous à la place.
+
+          <video
+            class="player__video"
+            id="filmVideo"
+            controls
+            playsinline
+            preload="metadata"
+            poster="assets/images/poster.jpg"
+          >
+            <source src="assets/film-majorque.MOV" type="video/mp4" />
+            Votre navigateur ne supporte pas la lecture vidéo.
+          </video>
+        -->
+          </div>
+        </div>
+        <p class="section__lead guestbook-nudge reveal">
+          T'as kiffé le film ? Alors laisses nous ton petit comm' !
+        </p>
+        <!-- MODIFIER ICI : bouton vers le formulaire du livre d'or, juste sous la vidéo -->
+        <a href="#petit-mot" class="btn btn--primary player__cta">
+          <span>LAISSER MON PETIT COMM'</span>
+        </a>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- SCÈNE 03 — UN PETIT MOT (formulaire du livre d'or) -->
+      <!-- ============================================ -->
+      <!--
+    Ce formulaire utilise "Netlify Forms" : une fois le site déposé sur Netlify,
+    les messages laissés ici arrivent automatiquement dans votre tableau de bord
+    Netlify (onglet "Forms"), sans connexion pour vos proches et sans base de
+    données à gérer. Voir LISEZ-MOI.md pour le détail — notamment comment faire
+    apparaître ensuite ces messages dans la section "Livre d'or" (Scène 05).
+    IMPORTANT : ce formulaire ne fonctionnera pas en local (sur votre ordinateur),
+    uniquement une fois le site en ligne sur Netlify.
+  -->
+      <section class="section guestbook" id="petit-mot">
+        <div class="section__inner section__inner--narrow">
+          <p class="scene-label reveal">Scène 03</p>
+          <!-- MODIFIER ICI : titre de la section livre d'or -->
+          <h2 class="section__title reveal">Le Petit Commentaire</h2>
+          <p class="section__lead reveal">
+            T'as fait parti de l'aventure ? Laisse nous un petit mot dans le
+            livre d'or des petits commentaires, on te lira avec plaisir ! <br />
+          </p>
+
+          <form
+            name="mot-doux"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="guestbook__form reveal"
+            id="guestbookForm"
+          >
+            <!-- champ requis par Netlify pour identifier le formulaire -->
+            <input type="hidden" name="form-name" value="mot-doux" />
+
+            <!-- champ anti-spam invisible, ne pas supprimer -->
+            <p class="guestbook__hidden">
+              <label>Ne pas remplir : <input name="bot-field" /></label>
+            </p>
+
+            <div class="guestbook__row">
+              <label for="prenom" class="guestbook__label">Ton Prénom</label>
+              <input
+                type="text"
+                id="prenom"
+                name="prenom"
+                class="guestbook__input"
+                required
+                maxlength="60"
+                placeholder="Votre prénom"
+              />
+            </div>
+
+            <div class="guestbook__row">
+              <label for="message" class="guestbook__label"
+                >Ton petit comm'</label
+              >
+              <textarea
+                id="message"
+                name="message"
+                class="guestbook__textarea"
+                required
+                maxlength="500"
+                rows="3"
+                placeholder="Un souvenir, un mot doux, une blague de l'été..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary guestbook__submit">
+              <span>Mon mot est dis !</span>
+            </button>
+
+            <p
+              class="guestbook__status"
+              id="guestbookStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+
+          <!-- MODIFIER ICI : bouton vers le mur du livre d'or (Scène 05) -->
+          <a href="#livre-d-or" class="btn btn--secondary guestbook__cta">
+            <span>LE LIVRE D'OR DES COMM'</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- SCÈNE 04 — GALERIE / SOUVENIRS -->
+      <!-- ============================================ -->
+      <section class="section gallery-section" id="souvenirs">
+        <div class="section__inner">
+          <p class="scene-label reveal">Scène 04</p>
+          <h2 class="section__title reveal">Quelques souvenirs</h2>
+          <p class="section__lead reveal">Des instants gravés</p>
+
+          <!--
+        MODIFIER ICI : galerie photo.
+        Déposez vos photos dans assets/ sous les noms photo-01.jpg, photo-02.jpg, etc.
+        Pour ajouter une photo : dupliquez un bloc <figure class="gallery__item">.
+        Pour changer une légende : modifiez le texte dans <figcaption>.
+        L'attribut data-time est un petit "timecode" décoratif façon pellicule de film,
+        vous pouvez le changer ou le laisser tel quel.
+      -->
+          <div class="gallery" id="gallery">
+            <figure class="gallery__item gallery__item--tall reveal">
+              <img src="assets/images/Avion.jpeg" alt="Avion" loading="lazy" />
+              <figcaption>
+                <span class="gallery__time">00:06:12</span
+                ><span class="gallery__caption">Ma première fois en avion</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery__item reveal">
+              <img
+                src="assets/images/coucher-de-soleil.jpeg"
+                alt="Coucher de soleil"
+                loading="lazy"
+              />
+              <figcaption>
+                <span class="gallery__time">00:20:47</span
+                ><span class="gallery__caption">Sunset</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery__item reveal">
+              <img
+                src="assets/images/Plage-2.jpeg"
+                alt="Ma soeur"
+                loading="lazy"
+              />
+              <figcaption>
+                <span class="gallery__time">00:18:03</span
+                ><span class="gallery__caption">Ma soeur</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery__item gallery__item--wide reveal">
+              <img
+                src="assets/images/la-crique.jpeg"
+                alt="Cala Mosques"
+                loading="lazy"
+              />
+              <figcaption>
+                <span class="gallery__time">00:15:30</span
+                ><span class="gallery__caption">Cala Mosques</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery__item reveal">
+              <img src="assets/images/vue.jpeg" alt="Vue" loading="lazy" />
+              <figcaption>
+                <span class="gallery__time">00:12:15</span
+                ><span class="gallery__caption">S'Arenal</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery__item gallery__item--tall reveal">
+              <img
+                src="assets/images/crique-2.jpeg"
+                alt="Amie"
+                loading="lazy"
+              />
+              <figcaption>
+                <span class="gallery__time">00:15:09</span
+                ><span class="gallery__caption">Ma vie cette meuf</span>
+              </figcaption>
+            </figure>
+            <!-- Ajoutez d'autres <figure class="gallery__item reveal">...</figure> ici si besoin -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- SCÈNE 05 — LIVRE D'OR (mur des petits mots) -->
+      <!-- ============================================ -->
+      <!--
+    Cette section affiche les messages déjà reçus. Netlify ne permet pas d'afficher
+    automatiquement les réponses du formulaire sur le site (elles restent dans votre
+    tableau de bord Netlify, onglet "Forms", pour des raisons de sécurité). Il faut
+    donc copier ici, à la main, les messages que vous souhaitez montrer.
+
+    MODIFIER ICI : pour ajouter un message, dupliquez un bloc <article class="wall__note">
+    et changez le prénom + le texte. Pour en retirer un, supprimez son bloc.
+    Voir LISEZ-MOI.md pour la démarche détaillée.
+  -->
+      <section class="section wall" id="livre-d-or">
+        <div class="section__inner">
+          <p class="scene-label reveal">Scène 05</p>
+          <h2 class="section__title reveal">
+            Le livre d'or des petits commentaires
+          </h2>
+          <p class="section__lead reveal">
+            Les voyages passent. Les souvenirs restent.<br />
+            Les petits commentaires aussi !<br />
+            Merci à tous ceux qui ont laissé un mot, on vous lit avec plaisir
+            !<br />
+          </p>
+
+          <div class="wall__grid">
+            <!-- EXEMPLE — à remplacer par un vrai message reçu via le formulaire -->
+            <article class="wall__note reveal">
+              <p class="wall__message">Olala je m'y revois !</p>
+              <p class="wall__name">Madi</p>
+            </article>
+            <article class="wall__note reveal">
+              <p class="wall__message">On repart quand ma Soeur ?</p>
+              <p class="wall__name">Madi</p>
+            </article>
+            <article class="wall__note reveal">
+              <p class="wall__message">Madré Miiia ... ce voyage !</p>
+              <p class="wall__name">Madi</p>
+            </article>
+            <article class="wall__note reveal">
+              <p class="wall__message">Est-ce que t'as kiffer ma Go ?</p>
+              <p class="wall__name">Madi</p>
+            </article>
+            <!-- Dupliquez ce bloc pour ajouter un nouveau message -->
+          </div>
+        </div>
+        <a href="#petit-mot" class="btn btn--primary player__cta">
+          <span>ON VEUT VOS COMM' !</span>
+        </a>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- SCÈNE 06 — CARTE MALLORCA -->
+      <!-- ============================================ -->
+      <section class="section map-section" id="carte">
+        <div class="section__inner">
+          <p class="scene-label reveal">Scène 06</p>
+          <h2 class="section__title reveal">île de Mallorca</h2>
+
+          <div class="map reveal">
+            <!-- Illustration minimaliste de l'île — MODIFIER ICI pour ajuster la silhouette si besoin -->
+            <svg
+              class="map__island"
+              viewBox="0 0 400 260"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M48 92 C40 70 66 48 96 44 C118 41 132 24 158 22 C188 20 206 36 234 34
+                   C268 32 292 12 322 22 C348 31 358 58 348 82 C340 100 352 112 344 132
+                   C336 152 352 164 340 184 C326 206 296 200 274 214
+                   C250 230 224 216 198 224 C170 232 150 216 122 220
+                   C92 224 72 206 66 180 C60 156 78 148 70 128 C64 112 54 110 48 92 Z"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+            </svg>
+
+            <!-- MODIFIER ICI : lieux du voyage. Ajustez top/left en % pour repositionner un point. -->
+            <div class="map__points">
+              <div class="map__point" style="top: 38%; left: 22%">
+                <span class="map__dot"></span>
+                <span class="map__label"
+                  >Soleil <span class="map__emoji">☀️</span></span
+                >
+              </div>
+              <div class="map__point" style="top: 62%; left: 68%">
+                <span class="map__dot"></span>
+                <span class="map__label"
+                  >Plage <span class="map__emoji">🌴</span></span
+                >
+              </div>
+              <div class="map__point" style="top: 20%; left: 58%">
+                <span class="map__dot"></span>
+                <span class="map__label"
+                  >Souvenirs <span class="map__emoji">🎬</span></span
+                >
+              </div>
+              <div class="map__point" style="top: 76%; left: 38%">
+                <span class="map__dot"></span>
+                <span class="map__label"
+                  >Soirées <span class="map__emoji">📼</span></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- SCÈNE 07 — MERCI -->
+      <!-- ============================================ -->
+      <section class="section thanks" id="merci">
+        <div class="section__inner section__inner--narrow">
+          <p class="scene-label reveal">Scène 07</p>
+          <h2 class="section__title reveal">Merci</h2>
+
+          <!-- MODIFIER ICI : le texte de remerciement -->
+          <p class="thanks__text reveal">
+            À toutes les personnes croisées sur cette île.<br />
+            qui ont rendu ces journées inoubliables.<br />
+            Bisouuus !
+          </p>
+
+          <p class="thanks__final reveal">Madi & Marine ☀️</p>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- GÉNÉRIQUE DE FIN -->
+      <!-- ============================================ -->
+      <section class="credits" id="generique">
+        <div class="credits__viewport">
+          <div class="credits__crawl" id="creditsCrawl">
+            <!-- MODIFIER ICI : le générique de fin, comme au cinéma -->
+            <p class="credits__film-title">MALLORCA</p>
+            <p class="credits__spacer"></p>
+            <p class="credits__role">Un film de</p>
+            <p class="credits__name">Madisson</p>
+            <p class="credits__spacer"></p>
+            <p class="credits__role">Avec</p>
+            <p class="credits__name">Marine</p>
+            <p class="credits__name">Et tous les autres, pour de vrai</p>
+            <p class="credits__spacer"></p>
+            <p class="credits__role">Images</p>
+            <p class="credits__name">Prises sur le vif, sans trop de plan</p>
+            <p class="credits__spacer"></p>
+            <p class="credits__role">Souvenirs</p>
+            <p class="credits__name">Tous ceux qui restent</p>
+            <p class="credits__spacer"></p>
+            <p class="credits__role">Été 2026</p>
+            <p class="credits__spacer"></p>
+            <p class="credits__spacer"></p>
+            <p class="credits__end">FIN</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================================ -->
+    <!-- BOUTON MUSIQUE (discret, bas de l'écran) -->
+    <!-- ============================================ -->
+    <!--
+  MODIFIER ICI : musique d'ambiance optionnelle.
+  Déposez un fichier audio dans assets/ (ex: assets/musique.mp3) et décommentez la source ci-dessous.
+  Le son ne se lance JAMAIS automatiquement — l'utilisateur doit cliquer.
+-->
+    <button
+      class="music-toggle"
+      id="musicToggle"
+      aria-label="Lancer la musique d'ambiance"
+      aria-pressed="false"
+    >
+      <span class="music-toggle__icon">🎵</span>
+      <span class="music-toggle__label">Musique</span>
+    </button>
+    <audio id="bgMusic" loop preload="none">
+      <source src="assets/Charger.mp3" type="audio/mpeg" />
+    </audio>
+
+    <footer class="footer">
+      <p>Mallorca — Été 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
